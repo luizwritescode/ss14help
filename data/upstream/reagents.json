@@ -1893,6 +1893,17 @@
    "sourceFile": "Reagents/narcotics.yml"
   },
   {
+   "color": "#068a01",
+   "desc": "A soothing chemical that speeds up metabolization drastically while asleep. Commonly used as an additive in intravenous medicine to aid recovery time.",
+   "dispensable": false,
+   "group": "Medicine",
+   "id": "Hypersomnolene",
+   "name": "hypersomnolene",
+   "physicalDesc": "opaque",
+   "serverOnly": false,
+   "sourceFile": "Reagents/medicine.yml"
+  },
+  {
    "color": "#4cb580",
    "desc": "A weak treatment for radiation damage. A precursor to arithrazine and phalanximine. Can cause vomiting.",
    "dispensable": false,

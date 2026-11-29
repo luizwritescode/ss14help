@@ -8558,6 +8558,35 @@
    "sourceFile": "Recipes/Reactions/chemicals.yml"
   },
   {
+   "category": "chemicals",
+   "effects": [],
+   "id": "Hypersomnolene",
+   "maxTemp": null,
+   "minTemp": null,
+   "mixers": [],
+   "priority": 0,
+   "products": {
+    "Hypersomnolene": 1
+   },
+   "quantized": false,
+   "reactants": {
+    "Aluminium": {
+     "amount": 1,
+     "catalyst": false
+    },
+    "Hydroxide": {
+     "amount": 1,
+     "catalyst": false
+    },
+    "Mercury": {
+     "amount": 1,
+     "catalyst": false
+    }
+   },
+   "serverOnly": false,
+   "sourceFile": "Recipes/Reactions/chemicals.yml"
+  },
+  {
    "category": "medicine",
    "effects": [],
    "id": "Hyronalin",
