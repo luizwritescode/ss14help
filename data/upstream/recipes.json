@@ -6184,7 +6184,7 @@
    "quantized": true,
    "reactants": {
     "Cornmeal": {
-     "amount": 15,
+     "amount": 45,
      "catalyst": false
     },
     "Egg": {
@@ -6192,7 +6192,7 @@
      "catalyst": false
     },
     "Milk": {
-     "amount": 10,
+     "amount": 15,
      "catalyst": false
     }
    },
@@ -6647,11 +6647,11 @@
    "quantized": true,
    "reactants": {
     "Cornmeal": {
-     "amount": 15,
+     "amount": 45,
      "catalyst": false
     },
     "Water": {
-     "amount": 10,
+     "amount": 15,
      "catalyst": false
     }
    },
