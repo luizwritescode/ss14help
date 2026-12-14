@@ -1,6 +1,6 @@
 {
  "branch": "master",
- "commitDate": "2026-12-13T21:43:40Z",
+ "commitDate": "2026-12-14T20:37:42Z",
  "counts": {
   "cooking": 218,
   "entities": 626,
@@ -9,12 +9,12 @@
   "reagents": 426,
   "sources": 358
  },
- "generatedAt": "2026-12-14T02:45:19Z",
+ "generatedAt": "2026-12-14T23:41:38Z",
  "repo": "https://github.com/space-wizards/space-station-14",
  "schemaVersion": "1.1.0",
  "server": "upstream",
  "serverName": "Wizard's Den",
- "sha": "3e1d0731cec66b7a7b8c87f97ae9655a34245690",
+ "sha": "ad75c51984e1715f67589cc82a596fb7be28ab8d",
  "warnings": [
   {
    "code": "ftl-error",
