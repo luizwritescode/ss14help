@@ -981,7 +981,7 @@
   },
   {
    "color": "#0091ff",
-   "desc": "Required for the proper function of cryogenics. Heals all standard types of damage, but only works in temperatures under 213K. It can treat and rejuvenate plants when applied in small doses.",
+   "desc": "Required for the proper function of cryogenics. Heals all standard types of damage but only works when the body temperature is low enough. It can treat and rejuvenate plants when applied in small doses.",
    "dispensable": false,
    "group": "Medicine",
    "id": "Cryoxadone",
