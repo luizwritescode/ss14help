@@ -2527,12 +2527,6 @@
  },
  {
   "category": "Medicine",
-  "id": "Hypersomnolene",
-  "kind": "reagent",
-  "name": "hypersomnolene"
- },
- {
-  "category": "Medicine",
   "id": "Hyronalin",
   "kind": "reagent",
   "name": "hyronalin"
